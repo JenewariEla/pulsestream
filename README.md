@@ -2,7 +2,7 @@
 
 A self-running data pipeline for **Kitebridge Payments** (a fictional fintech). Every five minutes it generates 500 synthetic transactions, loads them into MySQL in a single safe transaction, and verifies the result. The whole system runs in Docker.
 
-![Airflow graph view](docs/images/airflow-graph.jpeg)
+![Airflow graph view](docs/airflow-graph.png)
 
 ## The problem
 
